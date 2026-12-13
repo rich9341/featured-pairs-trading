@@ -1,0 +1,3 @@
+zscore_column: z40
+entry_threshold: 2.0
+exit_threshold: 0.5

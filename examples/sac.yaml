@@ -1,0 +1,10 @@
+algorithm: sac
+seed: 0
+total_timesteps: 8
+eval_freq: 4
+model:
+  buffer_size: 32
+  learning_starts: 2
+  batch_size: 4
+  policy_kwargs:
+    net_arch: [8]

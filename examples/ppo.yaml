@@ -1,0 +1,10 @@
+algorithm: ppo
+seed: 0
+total_timesteps: 8
+eval_freq: 4
+model:
+  n_steps: 8
+  batch_size: 4
+  n_epochs: 1
+  policy_kwargs:
+    net_arch: [8]

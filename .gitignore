@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+
+# Windows / Excel temporary files
+~$*
+Thumbs.db
+Desktop.ini
+
+# TensorBoard
+tb_logs/
+events.out.tfevents.*
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Logs
+*.log
+# Generated experiment outputs
+results/
+tb/
+tb_logs/
+*.npz
+
+# Generated data folders
+data/raw/
+data/processed/
+
+# Local experiment artifacts
+*_train_result*/
+*results舊版*/
+
+# Local runtime files
+*.tmp
+*.bak
+
+# Python build outputs
+*.egg-info/
+/build/
+/dist/
+
+# Local data and experiment outputs
+/data/

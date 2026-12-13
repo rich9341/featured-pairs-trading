@@ -1,0 +1,13 @@
+source:
+  type: csv
+  path: ../data/raw/prices.csv
+pair:
+  symbol_a: "1219.TW"
+  symbol_b: "1626.TW"
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+features:
+  zscore_windows: [40, 60, 120]
+  momentum_windows: [3, 5, 10]
